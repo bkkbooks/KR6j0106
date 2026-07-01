@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6j0106/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 西天譯經三藏朝散大夫試光祿卿明教大師臣法賢奉詔譯爾時世尊告阿難言汝當諦聽我今為汝及末法眾生宣說無量功德陀羅尼汝當憶念勿得忘失使於當來濁惡世中與諸眾生作大善利阿難若有眾生得聞此陀羅尼每日晨朝誦二十一遍是人於千劫中所積惡業悉皆消滅見身獲得安隱快樂若人志心持誦一洛叉數是人當來得見慈氏菩薩若持誦二洛叉數當來得見觀自在菩薩若持誦三洛叉數當來得見無量壽佛即說陀羅尼曰那謨引囉怛那二合怛囉二合夜引野一那莫阿引哩也二合阿彌多引婆引野二怛他引誐多引野三阿囉曷二合帝引三藐訖三二合沒馱引野四怛𭔞他引五阿彌帝引六阿彌覩引訥婆二合味引七阿彌多三婆味八阿彌多尾訖蘭二合引帝引九阿彌多尾訖蘭二合引多誐引彌儞十誐誐那計引哩底二合羯哩引十一薩哩嚩二合訖梨二合舍十二剎煬羯哩二合曳引娑嚩二合引賀引十三爾時阿難得聞如來說是無量功德陀羅尼已歡喜信受禮佛而退
+  hash: sha256:0ecf903a183b9ce3128ba4de4c1941ffcde1d1a03e156a23fd095bf26c5eccbf
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 佛說無量功德陀羅尼經, id: KR6j0106_T_001-juan-start, juan_n: '001', jhead: 佛說無量功德陀羅尼經}
+  - {type: 'cbeta:juan-end', offset: 360, content: 佛說無量功德陀羅尼經, id: KR6j0106_T_001-juan-end, juan_n: '001', jhead: 佛說無量功德陀羅尼經}
+metadata:
+  title: 佛說無量功德陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0934.xml
+    old_id: T19n0934
+hash: sha256:c44e09cc45c9ca3528867b06896fff8336ef2ca81e8477160251cbb5966b7777

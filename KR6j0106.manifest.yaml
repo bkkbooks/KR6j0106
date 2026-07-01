@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0106/v1
+canonical_location: https://kanripo.org/bkk/KR6j0106/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說無量功德陀羅尼經
+  identifiers:
+    alt_id:
+    - T19n0934
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0934.xml
+    old_id: T19n0934
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0106_000.yaml, hash: 'sha256:0945662e6a1012883813de869b035964cb8360d53dca0c4d3a4dd78b11c0b38c'}
+  - {seq: 1, filename: KR6j0106_001.yaml, hash: 'sha256:a432aed2e361ba88d6e7cec9cb1a723d958d96173ea5920fa07627c913e6cd05'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0106_001.markers.yaml, hash: 'sha256:66c40bfba6b33640b0768b5903b93825f5d936d872711d52eb7abe40031eabaf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0106_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 360
+  label: 佛說無量功德陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:dd732900219b08c4a9d56e9817aa322826d76967943e36c76f89383177effb8b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
