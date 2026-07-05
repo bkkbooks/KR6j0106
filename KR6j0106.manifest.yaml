@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0106_000.yaml, hash: 'sha256:0945662e6a1012883813de869b035964cb8360d53dca0c4d3a4dd78b11c0b38c'}
-  - {seq: 1, filename: KR6j0106_001.yaml, hash: 'sha256:a432aed2e361ba88d6e7cec9cb1a723d958d96173ea5920fa07627c913e6cd05'}
+  - {seq: 1, filename: KR6j0106_001.yaml, hash: 'sha256:c44e09cc45c9ca3528867b06896fff8336ef2ca81e8477160251cbb5966b7777'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0106_001.markers.yaml, hash: 'sha256:66c40bfba6b33640b0768b5903b93825f5d936d872711d52eb7abe40031eabaf'}
+  - {seq: 0, role: markers, filename: assets/KR6j0106_000.markers.yaml, hash: 'sha256:a54fd817c61cd5b386b74cdf986c68838f7923a8559fbc1db9a42880dc10c23c'}
+  - {seq: 1, role: markers, filename: assets/KR6j0106_001.markers.yaml, hash: 'sha256:c1bec25c60c473065a3a9a96d9e750bd447017b6c312a528bfa0c67d6d1c6889'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說無量功德陀羅尼經
   type: juan
   level: 1
-hash: sha256:dd732900219b08c4a9d56e9817aa322826d76967943e36c76f89383177effb8b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:98268a57fd3ede2450efedb9f949f5415149e36f7a24d142b6af70b992d71201
