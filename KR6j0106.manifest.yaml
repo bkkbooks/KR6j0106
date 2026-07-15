@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0106/v1
 canonical_location: https://kanripo.org/bkk/KR6j0106/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說無量功德陀羅尼經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0106_000.yaml, hash: 'sha256:0945662e6a1012883813de869b035964cb8360d53dca0c4d3a4dd78b11c0b38c'}
-  - {seq: 1, filename: KR6j0106_001.yaml, hash: 'sha256:c44e09cc45c9ca3528867b06896fff8336ef2ca81e8477160251cbb5966b7777'}
+  - {seq: 1, filename: KR6j0106_001.yaml, hash: 'sha256:f4abe26500620b0c64754910a3d406830e1f6a4a9ea91fdd23e95d2f08de183b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0106_000.markers.yaml, hash: 'sha256:a54fd817c61cd5b386b74cdf986c68838f7923a8559fbc1db9a42880dc10c23c'}
-  - {seq: 1, role: markers, filename: assets/KR6j0106_001.markers.yaml, hash: 'sha256:c1bec25c60c473065a3a9a96d9e750bd447017b6c312a528bfa0c67d6d1c6889'}
+  - {seq: 1, role: markers, filename: assets/KR6j0106_001.markers.yaml, hash: 'sha256:4fb1238ec06c469c8cf53c116883963bbcf0f193f54d80350f872486b054b4c1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 佛說無量功德陀羅尼經
   type: juan
   level: 1
-hash: sha256:98268a57fd3ede2450efedb9f949f5415149e36f7a24d142b6af70b992d71201
+hash: sha256:81cc723621481d9c946656e60abac0cbcdf78f56a285951439439500a60fd1a4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
